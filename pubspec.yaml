@@ -1,0 +1,46 @@
+name: render_loop
+description: "Audio visualizer that transforms music into stunning GPU-accelerated visuals"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Audio
+  just_audio: ^0.9.42
+
+  # File access
+  file_picker: ^8.1.6
+
+  # Permissions
+  permission_handler: ^11.3.1
+
+  # UI
+  google_fonts: ^6.2.1
+  flutter_animate: ^4.5.2
+  media_kit: ^1.2.6
+  media_kit_libs_windows_video: ^1.0.11
+
+  # Video Export
+  flutter_quick_video_encoder: ^1.7.2
+  path_provider: ^2.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  shaders:
+    - shaders/energy_orb.frag
+    - shaders/neon_bars.frag
+    - shaders/waveform_ring.frag
